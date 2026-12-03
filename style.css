@@ -2,3 +2,8 @@ body {
     font-family: Arial, sans-serif;
     background-color: #f0f0f0;
 }
+
+.titulo {
+    color: #3ddc97;
+    font-family: monospace;
+}
